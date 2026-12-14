@@ -1,0 +1,148 @@
+contrast,endpoint,mean,lo,hi,p,n
+sparse vs open | calm,links,-8.775,-9.902,-7.648,0.0,80
+sparse vs open | calm,delivery,-1.0781,-1.9939,-0.1623,0.0216,80
+sparse vs open | calm,orphan_frac,0.0063,0.0007,0.0119,0.0,80
+sparse vs open | calm,mean_hops,0.1188,0.0875,0.15,0.0,80
+sparse vs open | calm,false_pos,0.0,0.0,0.0,1.0,80
+sparse vs open | calm,dir_err,0.0768,0.0282,0.1254,0.0016,80
+sparse vs open | calm,eta_err,0.0007,-0.0001,0.0014,0.0766,80
+sparse vs open | w20_fire+radio,links,-8.775,-9.902,-7.648,0.0,80
+sparse vs open | w20_fire+radio,delivery,-4.2674,-5.5217,-3.013,0.0,80
+sparse vs open | w20_fire+radio,orphan_frac,0.0136,0.0052,0.022,0.0,80
+sparse vs open | w20_fire+radio,mean_hops,0.1393,0.1058,0.1727,0.0,80
+sparse vs open | w20_fire+radio,false_pos,0.0,0.0,0.0,1.0,80
+sparse vs open | w20_fire+radio,dir_err,-0.675,-1.7514,0.4014,0.2236,80
+sparse vs open | w20_fire+radio,eta_err,1.0379,-3.605,5.6808,0.676,80
+sparse vs open | w40_fire+radio,links,-8.775,-9.902,-7.648,0.0,80
+sparse vs open | w40_fire+radio,delivery,-9.1186,-11.6771,-6.5601,0.0,80
+sparse vs open | w40_fire+radio,orphan_frac,0.043,0.0189,0.0672,0.0,80
+sparse vs open | w40_fire+radio,mean_hops,0.0743,0.0139,0.1346,0.0172,80
+sparse vs open | w40_fire+radio,false_pos,0.0125,-0.0124,0.0374,1.0,80
+sparse vs open | w40_fire+radio,dir_err,0.0571,-7.7537,7.8679,0.9902,66
+sparse vs open | w40_fire+radio,eta_err,7.5502,-18.5444,33.6448,0.5888,66
+medium vs open | calm,links,-24.725,-27.5009,-21.9491,0.0,80
+medium vs open | calm,delivery,-3.0031,-4.4198,-1.5865,0.0,80
+medium vs open | calm,orphan_frac,0.0209,0.0098,0.0319,0.0,80
+medium vs open | calm,mean_hops,0.3836,0.3261,0.4411,0.0,80
+medium vs open | calm,false_pos,0.0,0.0,0.0,1.0,80
+medium vs open | calm,dir_err,0.1254,0.0416,0.2091,0.004,80
+medium vs open | calm,eta_err,0.0008,-0.0029,0.0046,0.6592,80
+medium vs open | w20_fire+radio,links,-24.725,-27.5009,-21.9491,0.0,80
+medium vs open | w20_fire+radio,delivery,-11.5448,-13.4738,-9.6157,0.0,80
+medium vs open | w20_fire+radio,orphan_frac,0.0461,0.0297,0.0626,0.0,80
+medium vs open | w20_fire+radio,mean_hops,0.4232,0.3612,0.4851,0.0,80
+medium vs open | w20_fire+radio,false_pos,0.0,0.0,0.0,1.0,80
+medium vs open | w20_fire+radio,dir_err,-1.073,-2.8555,0.7095,0.233,80
+medium vs open | w20_fire+radio,eta_err,8.7567,-4.4624,21.9758,0.2,80
+medium vs open | w40_fire+radio,links,-24.725,-27.5009,-21.9491,0.0,80
+medium vs open | w40_fire+radio,delivery,-18.9071,-22.0705,-15.7437,0.0,80
+medium vs open | w40_fire+radio,orphan_frac,0.0918,0.0593,0.1244,0.0,80
+medium vs open | w40_fire+radio,mean_hops,0.2909,0.1696,0.4122,0.0,80
+medium vs open | w40_fire+radio,false_pos,0.025,-0.01,0.06,0.4982,80
+medium vs open | w40_fire+radio,dir_err,7.1094,-3.0083,17.227,0.1704,66
+medium vs open | w40_fire+radio,eta_err,-35.3561,-130.4557,59.7436,0.7364,66
+dense vs open | calm,links,-41.625,-46.1572,-37.0928,0.0,80
+dense vs open | calm,delivery,-7.7536,-10.4982,-5.0091,0.0,80
+dense vs open | calm,orphan_frac,0.0664,0.0392,0.0937,0.0,80
+dense vs open | calm,mean_hops,0.7901,0.6905,0.8897,0.0,80
+dense vs open | calm,false_pos,0.0,0.0,0.0,1.0,80
+dense vs open | calm,dir_err,0.3755,0.2298,0.5213,0.0,80
+dense vs open | calm,eta_err,0.0557,-0.0188,0.1302,0.0548,80
+dense vs open | w20_fire+radio,links,-41.625,-46.1572,-37.0928,0.0,80
+dense vs open | w20_fire+radio,delivery,-21.7444,-24.707,-18.7817,0.0,80
+dense vs open | w20_fire+radio,orphan_frac,0.1104,0.0812,0.1397,0.0,80
+dense vs open | w20_fire+radio,mean_hops,0.8395,0.7316,0.9475,0.0,80
+dense vs open | w20_fire+radio,false_pos,0.0,0.0,0.0,1.0,80
+dense vs open | w20_fire+radio,dir_err,0.1999,-2.4222,2.8221,0.882,80
+dense vs open | w20_fire+radio,eta_err,13.0906,-4.6351,30.8162,0.1636,80
+dense vs open | w40_fire+radio,links,-41.625,-46.1572,-37.0928,0.0,80
+dense vs open | w40_fire+radio,delivery,-28.6612,-32.595,-24.7275,0.0,80
+dense vs open | w40_fire+radio,orphan_frac,0.1556,0.114,0.1971,0.0,80
+dense vs open | w40_fire+radio,mean_hops,0.6616,0.4816,0.8416,0.0,80
+dense vs open | w40_fire+radio,false_pos,0.25,0.1468,0.3532,0.0,80
+dense vs open | w40_fire+radio,dir_err,9.5856,-1.4256,20.5969,0.086,65
+dense vs open | w40_fire+radio,eta_err,-85.9814,-212.757,40.7942,0.2238,65
+radio fading on vs off | w20 | open,links,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | open,delivery,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | open,orphan_frac,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | open,mean_hops,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | open,false_pos,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | open,dir_err,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | open,eta_err,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | open,links,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | open,delivery,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | open,orphan_frac,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | open,mean_hops,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | open,false_pos,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | open,dir_err,0.0,0.0,0.0,1.0,66
+radio fading on vs off | w40 | open,eta_err,0.0,0.0,0.0,1.0,66
+wind40 fire only vs calm | open,links,0.0,0.0,0.0,1.0,80
+wind40 fire only vs calm | open,delivery,-35.1661,-42.0878,-28.2445,0.0,80
+wind40 fire only vs calm | open,orphan_frac,0.3635,0.2905,0.4364,0.0,80
+wind40 fire only vs calm | open,mean_hops,0.4419,0.3532,0.5305,0.0,80
+wind40 fire only vs calm | open,false_pos,0.0,0.0,0.0,1.0,80
+wind40 fire only vs calm | open,dir_err,40.6626,31.3647,49.9605,0.0,66
+wind40 fire only vs calm | open,eta_err,626.9536,449.027,804.8802,0.0,66
+radio fading on vs off | w20 | sparse,links,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | sparse,delivery,-2.479,-3.3982,-1.5598,0.0,80
+radio fading on vs off | w20 | sparse,orphan_frac,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | sparse,mean_hops,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | sparse,false_pos,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | sparse,dir_err,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | sparse,eta_err,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | sparse,links,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | sparse,delivery,-4.8205,-6.5165,-3.1245,0.0,80
+radio fading on vs off | w40 | sparse,orphan_frac,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | sparse,mean_hops,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | sparse,false_pos,0.0125,-0.0124,0.0374,1.0,80
+radio fading on vs off | w40 | sparse,dir_err,0.0,0.0,0.0,1.0,66
+radio fading on vs off | w40 | sparse,eta_err,0.0,0.0,0.0,1.0,66
+wind40 fire only vs calm | sparse,links,0.0,0.0,0.0,1.0,80
+wind40 fire only vs calm | sparse,delivery,-38.3861,-45.7204,-31.0519,0.0,80
+wind40 fire only vs calm | sparse,orphan_frac,0.4002,0.3234,0.477,0.0,80
+wind40 fire only vs calm | sparse,mean_hops,0.3974,0.2992,0.4955,0.0,80
+wind40 fire only vs calm | sparse,false_pos,0.0,0.0,0.0,1.0,80
+wind40 fire only vs calm | sparse,dir_err,40.6607,32.0781,49.2433,0.0,66
+wind40 fire only vs calm | sparse,eta_err,634.503,457.1538,811.8521,0.0,66
+radio fading on vs off | w20 | medium,links,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | medium,delivery,-6.0989,-7.3185,-4.8793,0.0,80
+radio fading on vs off | w20 | medium,orphan_frac,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | medium,mean_hops,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | medium,false_pos,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | medium,dir_err,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | medium,eta_err,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | medium,links,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | medium,delivery,-9.7035,-11.8401,-7.5669,0.0,80
+radio fading on vs off | w40 | medium,orphan_frac,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | medium,mean_hops,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | medium,false_pos,0.025,-0.01,0.06,0.4982,80
+radio fading on vs off | w40 | medium,dir_err,0.0,0.0,0.0,1.0,66
+radio fading on vs off | w40 | medium,eta_err,0.0,0.0,0.0,1.0,66
+wind40 fire only vs calm | medium,links,0.0,0.0,0.0,1.0,80
+wind40 fire only vs calm | medium,delivery,-41.3666,-48.7835,-33.9497,0.0,80
+wind40 fire only vs calm | medium,orphan_frac,0.4345,0.3558,0.5131,0.0,80
+wind40 fire only vs calm | medium,mean_hops,0.3492,0.2348,0.4636,0.0,80
+wind40 fire only vs calm | medium,false_pos,0.0,0.0,0.0,1.0,80
+wind40 fire only vs calm | medium,dir_err,47.6814,39.5844,55.7785,0.0,66
+wind40 fire only vs calm | medium,eta_err,591.5962,438.4347,744.7577,0.0,66
+radio fading on vs off | w20 | dense,links,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | dense,delivery,-10.0425,-11.6661,-8.4189,0.0,80
+radio fading on vs off | w20 | dense,orphan_frac,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | dense,mean_hops,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | dense,false_pos,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w20 | dense,dir_err,0.0191,-0.0243,0.0625,1.0,80
+radio fading on vs off | w20 | dense,eta_err,-0.7689,-2.2995,0.7616,1.0,80
+radio fading on vs off | w40 | dense,links,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | dense,delivery,-13.1249,-15.8618,-10.3879,0.0,80
+radio fading on vs off | w40 | dense,orphan_frac,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | dense,mean_hops,0.0,0.0,0.0,1.0,80
+radio fading on vs off | w40 | dense,false_pos,0.25,0.1468,0.3532,0.0,80
+radio fading on vs off | w40 | dense,dir_err,0.4212,-0.4185,1.2608,0.254,65
+radio fading on vs off | w40 | dense,eta_err,-36.9198,-110.6134,36.7739,0.254,65
+wind40 fire only vs calm | dense,links,0.0,0.0,0.0,1.0,80
+wind40 fire only vs calm | dense,delivery,-42.9489,-50.4224,-35.4753,0.0,80
+wind40 fire only vs calm | dense,orphan_frac,0.4526,0.3738,0.5315,0.0,80
+wind40 fire only vs calm | dense,mean_hops,0.3133,0.1497,0.477,0.0002,80
+wind40 fire only vs calm | dense,false_pos,0.0,0.0,0.0,1.0,80
+wind40 fire only vs calm | dense,dir_err,48.7707,41.7543,55.7871,0.0,65
+wind40 fire only vs calm | dense,eta_err,580.4422,428.7082,732.1763,0.0,65

@@ -1,0 +1,14 @@
+{
+  "scenario": "forest",
+  "model": "Sionna RT path gain; simplified vegetation geometry",
+  "frequency_hz": 2400000000.0,
+  "rows": 4,
+  "cols": 4,
+  "spacing_m": 10.0,
+  "node_height_m": 1.5,
+  "seed": 42,
+  "max_depth": 1,
+  "matrix_units": "dB power gain, receiver rows by transmitter columns",
+  "matrix_order": "column-major spatial index x_cell * rows + y_cell",
+  "caveat": "Synthetic geometry; calibrate materials and antenna model against measurements before field claims."
+}

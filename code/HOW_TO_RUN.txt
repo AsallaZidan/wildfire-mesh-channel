@@ -1,0 +1,104 @@
+HOW TO RUN THE DEMO AND MAKE THE FIGURES
+=======================================
+
+1. OPEN THE CODE FOLDER
+-----------------------
+Open CMD and type:
+
+    cd Desktop\Wireless_Project_Code_Final\Wireless_Project\code
+
+The line must end with  \code>
+
+(First time only, with internet:  pip install numpy scipy pandas matplotlib)
+
+
+2. RUN A SIMULATION (about 1 second)
+------------------------------------
+One simulation:
+
+    python demo.py run --canopy dense --wind w40_fire+radio
+
+    Expected: links 27, hops 2.77, delivery 31.3 %
+
+All four forests side by side:
+
+    python demo.py compare
+    python demo.py compare --wind w40_fire+radio
+
+    canopy:  open | sparse | medium | dense
+    wind:    calm | w20_fire | w20_fire+radio | w40_fire | w40_fire+radio
+    other:   --grid 4   --seed 1   --seeds 5
+
+
+3. MAKE A FIGURE (opens in a window, also saved in code\figures_out)
+--------------------------------------------------------------------
+Close the window before typing the next command.
+
+    Forest, nodes and links (Fig. 2):
+        python demo.py scene --show
+        python demo.py scene --canopy dense --seed 5 --show
+
+    Links and hops per forest, RQ1 (Fig. 4, slide 8):
+        python demo.py plot rq1 --show
+
+    Delivery by forest and wind, RQ2 (Fig. 5, slide 9):
+        python demo.py plot rq2 --show
+
+    Packet reception vs distance (Fig. 3):
+        python demo.py plot prr --show
+
+    Trunks vs leaves, ablation (Fig. 7):
+        python demo.py plot ablation --show
+
+    Sensitivity, RQ3 (Fig. 8), also prints -20.4 to -32.7:
+        python demo.py plot sens --show
+
+
+4. FIGURES THAT DO NOT COME FROM THIS CODE
+------------------------------------------
+    Sionna RT images (Fig. 6, slide 11): open the folder  figures_3d
+        forest_scene.png, mesh_topology.png, open_scene.png
+    Fig. 1 (diagram): drawn in LaTeX inside article\main.tex
+
+
+5. IF ASKED FOR THE FULL STUDY
+------------------------------
+    python -I experiments/run_study.py results/study_raw.csv     (about 10 minutes)
+Say: "The full study takes about 10 minutes, so here is one run and the
+figure from the saved results." Then use steps 2 and 3.
+
+
+6. IF SOMETHING FAILS
+---------------------
+    "python is not recognized"      use  py  instead of  python
+    "No module named ..."           pip install numpy scipy pandas matplotlib
+    "can't open file 'demo.py'"     you are not in the code folder, see step 1
+
+
+7. USING channel.py DIRECTLY
+----------------------------
+channel.py is a module: "python sim/channel.py" runs but prints nothing.
+The simulator (network.py) and demo.py import it. To call it by hand,
+type  python  in the code folder, then paste these lines one by one:
+
+    from sim.channel import weissberger_db, prr, snr_for_prr
+    from sim.config import Config
+    import math
+    cfg = Config()
+    weissberger_db(4)
+    weissberger_db(8)
+    snr18 = snr_for_prr(cfg.prr_link_min, cfg.packet_bytes) + cfg.link_margin_db
+    for d in [10, 18, 20, 22]: print(d, prr(snr18 - 10*cfg.pl_exponent*math.log10(d/18), 30))
+
+    Expected: 2.31 dB, 4.62 dB, PRR 1.0 / 0.989 / 0.848 / 0.37
+
+Build a forest and count links:
+
+    from sim.engine import Engine
+    e = Engine(Config(seed=1, grid_rows=4, grid_cols=4, placement_jitter=0.1, channel_model="scene", tree_density_ha=600))
+    len(e.net.channel.trees)
+    sum(len(v) for v in e.net.neighbors.values()) // 2
+
+    Expected: 67 trees, 27 links  (with tree_density_ha=0: 0 trees, 44 links)
+
+Type  exit()  to leave Python.
